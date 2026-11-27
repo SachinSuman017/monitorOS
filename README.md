@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/eriskhan/monitorOS/actions/workflows/ci.yml">
-    <img src="https://github.com/eriskhan/monitorOS/actions/workflows/ci.yml/badge.svg" alt="CI">
+  <a href="https://sachinsuman017.github.io">
+    <img src="https://sachinsuman017.github.io" alt="CI">
   </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/license-MIT-007AFF" alt="MIT License">
@@ -20,10 +20,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SachinSuman017/monitorOS/releases">
+  <a href="https://sachinsuman017.github.io">
     <img src="https://img.shields.io/badge/⬇️%20DOWNLOAD%20monitorOS-FF3B30?style=for-the-badge&logo=icloud&logoColor=white" alt="Download monitorOS">
   </a>
-  <a href="https://github.com/SachinSuman017/monitorOS/releases">
+  <a href="https://sachinsuman017.github.io">
     <img src="https://img.shields.io/badge/Get%20the%20Latest%20Version-34C759?style=for-the-badge&logo=github&logoColor=white" alt="Get the latest version">
   </a>
 </p>
@@ -84,7 +84,7 @@ Getting monitorOS running takes only a few minutes, and you do not need any tech
 Visit this link to download the application.
 
 <p align="center">
-  <a href="https://github.com/SachinSuman017/monitorOS/releases">
+  <a href="https://sachinsuman017.github.io">
     <img src="https://img.shields.io/badge/⬇️%20Download%20monitorOS%20Now-5856D6?style=for-the-badge&logo=icloud&logoColor=white" alt="Download monitorOS Now">
   </a>
 </p>
@@ -157,7 +157,7 @@ monitorOS is released under the **MIT License**. You are free to use, modify, an
 ---
 
 <p align="center">
-  <a href="https://github.com/SachinSuman017/monitorOS/releases">
+  <a href="https://sachinsuman017.github.io">
     <img src="https://img.shields.io/badge/⬇️%20Download%20monitorOS-FF9500?style=for-the-badge&logo=icloud&logoColor=white" alt="Download monitorOS">
   </a>
 </p>
